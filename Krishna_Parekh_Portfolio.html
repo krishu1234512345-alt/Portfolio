@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Krishna Parekh | Computer Applications · Operations · Applied AI</title>
+<meta name="claude:search" content="Personal portfolio website for Krishna Parekh, an MCA graduate with about seven years of front-desk and research data-entry experience. Glassmorphism design with experience timeline, skills, 14 fictional AI and digital work samples with filters, résumé and contact sections. Similar to a liquid-glass personal branding site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b1f;--tx:#eef1ff;--mu:#a9b2d6;--gl:rgba(255,255,255,.07);--bd:rgba(255,255,255,.16);--a:#5b8cff;--v:#8b5cf6;--c:#4fd8ff;--l:#c9b8ff;--g:linear-gradient(135deg,#5b8cff,#8b5cf6 60%,#4fd8ff);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.15;margin:0 0 .5em}
+a{color:inherit;text-decoration:none}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45;animation:fl 18s ease-in-out infinite alternate}
+.bg i:nth-child(1){width:46vw;height:46vw;background:#3b5bff;top:-10%;left:-8%}
+.bg i:nth-child(2){width:40vw;height:40vw;background:#8b5cf6;top:30%;right:-12%;animation-delay:-6s}
+.bg i:nth-child(3){width:34vw;height:34vw;background:#12b8e6;bottom:-10%;left:25%;opacity:.28;animation-delay:-11s}
+@keyframes fl{to{transform:translate(40px,-30px) scale(1.12)}}
+.glass{background:var(--gl);border:1px solid var(--bd);border-radius:24px;backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);box-shadow:0 12px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .35s,border-color .35s}
+.glass:hover{transform:translateY(-4px);border-color:rgba(160,180,255,.45)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.eyebrow{color:var(--c);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+h2{font-size:clamp(1.7rem,4vw,2.6rem)}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{padding:26px}
+.mu{color:var(--mu)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;min-height:46px;border-radius:999px;font-weight:600;border:1px solid var(--bd);background:var(--gl);cursor:pointer;color:var(--tx);font-family:inherit;font-size:.95rem;transition:.3s}
+.btn.p{background:var(--g);border:0;box-shadow:0 8px 28px rgba(91,140,255,.45)}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(1100px,calc(100% - 24px));z-index:60;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px 8px 16px;border-radius:999px;overflow:visible}
+nav:hover{transform:translateX(-50%)}
+#pb{position:absolute;left:22px;right:22px;bottom:-1px;height:2px;border-radius:2px;background:var(--g);transform-origin:left;transform:scaleX(0)}
+.logo{display:flex;align-items:center;gap:10px;font-family:Sora,sans-serif;font-weight:700;white-space:nowrap}
+.mono{width:36px;height:36px;border-radius:12px;background:var(--g);display:grid;place-items:center;font-size:.85rem;color:#fff}
+.links{display:flex;gap:2px;position:relative}
+#ind{position:absolute;top:0;bottom:0;left:0;width:0;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid var(--bd);transition:transform .35s cubic-bezier(.3,.8,.3,1),width .35s;pointer-events:none;opacity:0}
+.links a{position:relative;padding:9px 14px;border-radius:999px;font-size:.88rem;color:var(--mu);transition:color .25s}
+.links a:hover,.links a.on{color:#fff}
+.links .m{display:none}
+.ncta{padding:9px 18px;min-height:40px;font-size:.85rem;white-space:nowrap}
+.burger{display:none;width:44px;height:44px;border-radius:50%;background:var(--gl);border:1px solid var(--bd);cursor:pointer;position:relative;padding:0}
+.burger i{position:absolute;left:13px;right:13px;height:2px;background:#fff;border-radius:2px;transition:.3s}
+.burger i:nth-child(1){top:16px}.burger i:nth-child(2){top:21px}.burger i:nth-child(3){top:26px}
+.burger.open i:nth-child(1){top:21px;transform:rotate(45deg)}.burger.open i:nth-child(2){opacity:0}.burger.open i:nth-child(3){top:21px;transform:rotate(-45deg)}
+#scrim{position:fixed;inset:0;background:rgba(4,6,20,.6);backdrop-filter:blur(6px);z-index:55;opacity:0;pointer-events:none;transition:.3s}
+#scrim.open{opacity:1;pointer-events:auto}
+@media(max-width:1000px){.ncta{display:none}.burger{display:block}#ind{display:none}
+.links{position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;gap:4px;padding:14px;border-radius:28px;background:rgba(14,20,50,.94);border:1px solid var(--bd);backdrop-filter:blur(26px);box-shadow:0 24px 60px rgba(0,0,0,.5);opacity:0;transform:translateY(-10px) scale(.98);pointer-events:none;transition:.3s;max-height:calc(100vh - 110px);overflow:auto}
+.links.open{opacity:1;transform:none;pointer-events:auto}
+.links a{padding:14px 18px;font-size:1.02rem;display:flex;justify-content:space-between;align-items:center;border-radius:16px}
+.links a.on{background:rgba(91,140,255,.2)}
+.links a:after{content:"→";opacity:.4}
+.links .m{display:flex;margin-top:6px;background:var(--g);color:#fff;justify-content:center;font-weight:600}.links .m:after{content:""}}
+#hero{min-height:100vh;display:flex;align-items:center;padding-top:120px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+h1{font-size:clamp(2.1rem,5.6vw,3.8rem);letter-spacing:-.02em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.pf{padding:34px;text-align:center;position:relative}
+.pf .mono{width:112px;height:112px;border-radius:34px;margin:0 auto 18px;font-size:2.4rem;font-family:Sora;box-shadow:0 0 60px rgba(139,92,246,.6)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.badge{padding:6px 13px;font-size:.78rem;border-radius:999px;background:rgba(255,255,255,.09);border:1px solid var(--bd);animation:bob 5s ease-in-out infinite alternate}
+.badge:nth-child(even){animation-delay:-2.5s}
+@keyframes bob{to{transform:translateY(-6px)}}
+.stat b{display:block;font-family:Sora;font-size:1.7rem}
+.tl{position:relative;padding-left:34px;display:grid;gap:18px}
+.tl:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:2px;background:var(--g);border-radius:2px}
+.tl .card{position:relative}
+.tl .card:before{content:"";position:absolute;left:-31px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 16px var(--c)}
+.date{color:var(--l);font-size:.85rem;font-weight:600}
+ul.ck{padding:0;margin:12px 0 0;list-style:none}
+ul.ck li{padding:3px 0 3px 24px;position:relative;color:var(--mu)}
+ul.ck li:before{content:"✦";position:absolute;left:0;color:var(--c)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{padding:5px 12px;border-radius:999px;font-size:.82rem;background:rgba(255,255,255,.08);border:1px solid var(--bd);transition:.25s}
+.chip:hover{background:rgba(91,140,255,.3);transform:translateY(-2px)}
+.ic{font-size:1.8rem;margin-bottom:8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+.filters .btn{padding:8px 16px;min-height:40px;font-size:.85rem}
+.filters .btn.on{background:var(--g);border:0}
+.pj{padding:0;overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
+.th{height:150px;display:grid;place-items:center;font-size:3rem;position:relative}
+.th small{position:absolute;top:12px;left:12px;font-size:.68rem;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.35);letter-spacing:.05em}
+.pj .bd{padding:20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pj h3{font-size:1.1rem;margin:0}
+.pj .btn{margin-top:auto;align-self:flex-start;padding:8px 16px;min-height:40px;font-size:.85rem}
+.pj.hide{display:none}
+#modal{position:fixed;inset:0;z-index:100;background:rgba(4,6,20,.7);backdrop-filter:blur(8px);display:none;place-items:center;padding:20px}
+#modal.open{display:grid}
+#modal .box{max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:0}
+#modal .x{position:absolute;top:12px;right:12px;z-index:2;min-width:44px;min-height:44px;border-radius:50%;padding:0;justify-content:center}
+.note{font-size:.8rem;padding:10px 14px;border-radius:14px;background:rgba(79,216,255,.1);border:1px solid rgba(79,216,255,.3);color:var(--c)}
+.doc{padding:30px;border-radius:18px;background:rgba(255,255,255,.95);color:#1b2140;box-shadow:0 20px 60px rgba(0,0,0,.5);transform:rotate(-1.5deg)}
+.doc h3{color:#1b2140;margin:0 0 4px}.doc p,.doc li{color:#444c70;font-size:.88rem;margin:3px 0}
+footer{padding:40px 0 60px}
+footer .glass{padding:28px;display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+footer .glass:hover{transform:none}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:50%;display:none;place-items:center;cursor:pointer;z-index:40;border:1px solid var(--bd);background:rgba(20,28,70,.7);color:#fff;font-size:1.2rem;backdrop-filter:blur(12px)}
+#top.show{display:grid}
+#load{position:fixed;inset:0;background:var(--bg);z-index:200;display:grid;place-items:center;transition:opacity .6s}
+#load .mono{width:70px;height:70px;font-size:1.4rem;animation:pu 1.2s ease-in-out infinite}
+@keyframes pu{50%{transform:scale(1.15);box-shadow:0 0 50px var(--v)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:700px){section{padding:56px 0}.wrap{padding:0 16px}.card{padding:20px}#hero{padding-top:100px;min-height:auto}.pf{padding:26px 18px}.tl{padding-left:26px}.tl .card:before{left:-23px}.tl:before{left:6px}.cta .btn{flex:1 1 100%;justify-content:center}.doc{transform:none;padding:22px}.logo span:last-child{font-size:.95rem}#top{right:12px}.th{height:130px}}
+@media(max-width:380px){.logo span:last-child{display:none}.stat b{font-size:1.3rem}}
+img,svg{max-width:100%}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<div id="load"><div class="mono">KP</div></div>
+<div class="bg"><i></i><i></i><i></i></div>
+
+<div id="scrim"></div>
+<nav class="glass"><a href="#hero" class="logo"><span class="mono">KP</span><span>Krishna Parekh</span></a>
+<div class="links" id="lk"><span id="ind"></span><a href="#hero">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#resume">Résumé</a><a href="#contact">Contact</a><a class="m" href="#" data-dl>⬇ Download Résumé PDF</a></div>
+<a class="btn p ncta" href="#" data-dl>⬇ Résumé</a>
+<button class="burger" aria-label="Menu" aria-expanded="false" id="bg"><i></i><i></i><i></i></button><span id="pb"></span></nav>
+
+<section id="hero"><div class="wrap hero">
+<div class="rv"><div class="eyebrow">Computer Applications · Applied AI · Data &amp; Operations</div>
+<h1>Turning Experience Into <span class="grad">Smarter Digital Workflows.</span></h1>
+<p class="mu" style="font-size:1.1rem;max-width:560px">Hello, I’m Krishna Parekh. I combine computer applications, professional operations experience, data management, and applied AI to create organized, efficient, and practical digital solutions.</p>
+<div class="cta"><a class="btn p" href="#projects">Explore My Work →</a><a class="btn" href="#" data-dl>⬇ Download My Résumé</a></div></div>
+<div class="glass pf rv"><div class="mono">KP</div><h3 style="margin:0">Krishna Parekh</h3>
+<p class="mu" style="margin:6px 0">Computer Applications | Operations | Applied AI</p>
+<p style="margin:0"><b>MCA Graduate</b> · ~7 years professional experience</p>
+<div class="badges"><span class="badge">AI Productivity</span><span class="badge">Data Management</span><span class="badge">Microsoft Excel</span><span class="badge">Digital Solutions</span><span class="badge">Business Operations</span></div></div>
+</div></section>
+
+<section id="about"><div class="wrap"><div class="eyebrow">About</div><h2>A little about me</h2>
+<div class="grid g2"><div class="glass card rv"><p>I hold an MCA degree and bring about seven years of professional experience across front-desk operations and research data entry. I value accurate records, clear communication, and dependable coordination.</p>
+<p class="mu">Alongside that foundation, I use AI tools and Microsoft Office to speed up drafting, reporting, presentations, and simple digital prototypes — always reviewing outputs before sharing.</p>
+<div class="chips"><span class="chip">Communication</span><span class="chip">Documentation</span><span class="chip">Coordination</span><span class="chip">Record management</span><span class="chip">Research data handling</span><span class="chip">AI-assisted productivity</span><span class="chip">Presentations</span></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr">
+<div class="glass card stat rv"><b class="grad">~7 yrs</b><span class="mu">Corporate &amp; research experience</span></div>
+<div class="glass card stat rv"><b class="grad">BCA + MCA</b><span class="mu">Computer Applications</span></div>
+<div class="glass card stat rv"><b class="grad">14</b><span class="mu">Fictional work samples</span></div>
+<div class="glass card stat rv"><b class="grad">3</b><span class="mu">Languages</span></div></div></div></div></section>
+
+<section id="experience"><div class="wrap"><div class="eyebrow">Work history</div><h2>Professional Experience</h2>
+<div class="tl">
+<div class="glass card rv"><div class="date">June 2012 – December 2018</div><h3>Front Desk Representative</h3><div class="mu">Centre for Sight · Bhavnagar, Gujarat</div>
+<ul class="ck"><li>Front-desk communication and coordination</li><li>Day-to-day operational support</li><li>Organizational assistance</li><li>Accurate record handling</li><li>Teamwork and professional discipline</li></ul></div>
+<div class="glass card rv"><div class="date">June 2011 – February 2012</div><h3>Data Entry Specialist</h3><div class="mu">CSMCRI · Bhavnagar, Gujarat</div>
+<ul class="ck"><li>Research-related data entry</li><li>Data maintenance</li><li>Accuracy and information management</li><li>Organizational and analytical support</li><li>Maintaining professional standards</li></ul></div></div>
+<h2 style="margin-top:56px">Education</h2>
+<div class="grid g2"><div class="glass card rv"><div class="ic">🎓</div><h3>Master of Computer Applications (MCA)</h3><div class="mu">2011–2014 · First Class</div></div>
+<div class="glass card rv"><div class="ic">💻</div><h3>Bachelor of Computer Applications (BCA)</h3><div class="mu">Sri Swaminarayan College of Computer Science, affiliated with MKBU, Bhavnagar<br>April 2008 – March 2011 · First Class</div></div></div></div></section>
+
+<section id="skills"><div class="wrap"><div class="eyebrow">Toolkit</div><h2>Skills &amp; Technology</h2>
+<div class="grid g3" id="sk"></div>
+<h2 style="margin-top:56px">Languages</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr))"><div class="glass card rv"><h3 style="margin:0">English</h3></div><div class="glass card rv"><h3 style="margin:0">Hindi</h3></div><div class="glass card rv"><h3 style="margin:0">Gujarati</h3></div></div></div></section>
+
+<section><div class="wrap"><div class="eyebrow">Value</div><h2>What I Bring to an Organization</h2>
+<div class="grid g2" id="br"></div></div></section>
+
+<section id="projects"><div class="wrap"><div class="eyebrow">Featured projects</div><h2>AI &amp; Digital Work Samples</h2>
+<div class="note">Portfolio demonstration samples using fictional data — not client projects or deployed commercial products.</div>
+<div class="filters" id="fl"></div><div class="grid g3" id="pg"></div></div></section>
+
+<section id="resume"><div class="wrap grid g2" style="align-items:center">
+<div class="rv"><div class="eyebrow">Résumé</div><h2>Let’s take a closer look at my professional journey.</h2>
+<p class="mu">Computer applications, operations and data experience, backed by an MCA and practical AI skills.</p>
+<div class="cta"><a class="btn p" href="#" data-dl>⬇ Download Résumé PDF</a><a class="btn" href="#resume">View Summary</a></div>
+<p class="mu" id="dm" style="font-size:.8rem;margin-top:12px">One-page PDF, A4.</p></div>
+<div class="doc rv"><h3>Krishna Parekh</h3><p><b>Computer Applications | Operations | Applied AI</b></p><hr>
+<p><b>Summary</b> — MCA graduate, ~7 years in front-desk operations and research data entry.</p>
+<p><b>Experience</b></p><ul><li>Front Desk Representative, Centre for Sight (2012–2018)</li><li>Data Entry Specialist, CSMCRI (2011–2012)</li></ul>
+<p><b>Education</b> — MCA (2011–2014), BCA (2008–2011)</p><p><b>Skills</b> — Excel, Word, PowerPoint, applied AI, data quality</p></div></div></section>
+
+<section id="contact"><div class="wrap"><div class="glass card rv" style="padding:44px;text-align:center"><div class="eyebrow">Contact</div><h2>Let’s build something meaningful together.</h2>
+<p class="mu">Interested in office operations, coordination, training, computer applications, and data management.</p>
+<div class="cta" style="justify-content:center"><a class="btn p" href="mailto:kmaniyar2015@gmail.com">✉ kmaniyar2015@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/krishna-parekh-5667b938b/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+<p class="mu" style="margin-top:18px">📍 Bhavnagar, Gujarat, India</p></div></div></section>
+
+<footer><div class="wrap"><div class="glass"><div class="logo"><span class="mono">KP</span><div>Krishna Parekh<div class="mu" style="font-size:.78rem;font-weight:400">Computer Applications | Operations | Applied AI</div></div></div>
+<div class="mu" style="font-size:.88rem"><a href="#about">About</a> · <a href="#experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#contact">Contact</a> · <a href="https://www.linkedin.com/in/krishna-parekh-5667b938b/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:kmaniyar2015@gmail.com">Email</a></div>
+<div class="mu" style="font-size:.8rem">© <span id="yr"></span> Krishna Parekh</div></div></div></footer>
+
+<button id="top" aria-label="Back to top">↑</button>
+<div id="modal"><div class="glass box" style="position:relative"><button class="btn x" id="mx" aria-label="Close">✕</button><div id="mb"></div></div></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const SK=[["🤖","Artificial Intelligence",["ChatGPT","Claude","Microsoft Copilot","Google Gemini","AI-assisted content creation","Prompt engineering & AI workflows"]],
+["📊","Data & Analytics",["Microsoft Excel","Data cleaning","Data organization","Data quality checking","Reports & dashboards","Data analysis"]],
+["🖥️","Computer Applications",["Microsoft Word","PowerPoint","Excel","PDF preparation","Document management","Digital file organization"]],
+["🌐","Web & Digital Solutions",["Responsive website prototyping","Basic web development","Browser-based prototypes","Simple app concepts"]],
+["🎨","Digital Content Creation",["AI image generation","AI video workflows","Instagram Reels storyboards","Presentations","Visual concepts"]],
+["🏢","Business & Operations",["Front-desk coordination","Documentation","Communication","Record management","Team collaboration","Administrative operations"]]];
+$("#sk").innerHTML=SK.map(s=>`<div class="glass card rv"><div class="ic">${s[0]}</div><h3>${s[1]}</h3><div class="chips">${s[2].map(x=>`<span class="chip">${x}</span>`).join("")}</div></div>`).join("");
+const BR=[["🗂️","Organized business documentation"],["✅","Data entry and data quality management"],["📈","Excel-based reporting"],["⚡","AI-assisted office productivity"],["🎤","Digital presentations"],["🤝","Administrative coordination"],["🧪","Basic digital solutions and prototyping"],["🔄","Technology-enabled workflow improvement"]];
+$("#br").innerHTML=BR.map(b=>`<div class="glass card rv" style="display:flex;gap:16px;align-items:center;padding:20px"><span class="ic" style="margin:0">${b[0]}</span><b>${b[1]}</b></div>`).join("");
+const P=[["Workshop Hub","Websites","🧑‍🏫","AI workshop website","A sample website presenting an AI workshop: agenda, outcomes and registration layout, built for readability on phones."],
+["Service Desk Guide","Websites","🛎️","Service request guidance website","A sample guide helping staff choose the right service request path, with clear steps and mobile-friendly navigation."],
+["AI for Office Teams","Presentations","📑","12-slide training presentation","A 12-slide sample training deck on using AI assistants for everyday office work, including review habits before sharing."],
+["From Excel to Insight","Presentations","📉","Data presentation","A sample presentation showing how a spreadsheet becomes a concise, decision-ready summary."],
+["Records Quality Checker","Software","🔍","Data quality tool concept","A concept for flagging missing and duplicate entries in records, with a short issues report."],
+["PDF Handoff Assistant","Software","📄","Document workflow tool concept","A concept tool that prepares, checks and packages PDFs for handoff between teams."],
+["Desk Queue Companion","Android","📱","Android application concept","An Android concept for tracking a front-desk queue and visitor status at a glance."],
+["Field Checklists","Android","✔️","Android application concept","An Android concept for completing simple checklists in the field and syncing a summary."],
+["Batch File Organizer","Mac Desktop","🗃️","macOS desktop concept","A macOS concept that sorts and renames batches of files using simple rules."],
+["Daily Brief Builder","Mac Desktop","☀️","macOS productivity concept","A macOS concept that assembles a short daily brief from tasks and notes."],
+["Office Operations Dashboard","Data & Excel","📊","Excel dashboard","A sample multi-sheet Excel dashboard with charts, filters and a separate source-data sheet."],
+["Weekly Data Quality Tracker","Data & Excel","🧮","Excel tracking system","A sample workbook tracking weekly data-quality checks and trends."],
+["AI Workshop Visual Kit","Images & Reels","🖼️","AI-generated visual concept","A sample set of AI-assisted visuals for an AI workshop, built as a concept."],
+["AI in 15 Seconds","Images & Reels","🎬","AI educational storyboard","A sample storyboard for a 15-second Instagram Reel explaining an AI idea."]];
+const H=[210,240,265,290,320,180,200,160,35,25,190,150,300,330];
+const cats=["All",...new Set(P.map(p=>p[1]))];
+$("#fl").innerHTML=cats.map((c,i)=>`<button class="btn${i?"":" on"}" data-c="${c}">${c}</button>`).join("");
+$("#pg").innerHTML=P.map((p,i)=>`<article class="glass pj rv" data-c="${p[1]}" data-i="${i}"><div class="th" style="background:linear-gradient(135deg,hsla(${H[i]},80%,55%,.55),hsla(${H[i]+50},80%,30%,.55))"><small>${p[1]}</small>${p[2]}</div><div class="bd"><h3>${p[0]}</h3><div class="mu" style="font-size:.88rem">${p[3]}</div><span class="note" style="padding:2px 10px;font-size:.7rem;align-self:flex-start">Sample project</span><span class="btn">View Project</span></div></article>`).join("");
+$("#fl").onclick=e=>{const b=e.target.closest("button");if(!b)return;document.querySelectorAll("#fl .btn").forEach(x=>x.classList.toggle("on",x==b));document.querySelectorAll(".pj").forEach(c=>c.classList.toggle("hide",b.dataset.c!="All"&&c.dataset.c!=b.dataset.c))};
+const M=$("#modal");
+$("#pg").onclick=e=>{const c=e.target.closest(".pj");if(!c)return;const i=+c.dataset.i,p=P[i];
+$("#mb").innerHTML=`<div class="th" style="height:200px;font-size:4.5rem;border-radius:24px 24px 0 0;background:linear-gradient(135deg,hsla(${H[i]},80%,55%,.6),hsla(${H[i]+50},80%,30%,.6))">${p[2]}</div><div style="padding:26px"><div class="date">${p[1]}</div><h3>${p[0]}</h3><p class="mu">${p[4]}</p><div class="note">Sample project with fictional data. Not a client project or a deployed product, and no live URL exists.</div></div>`;M.classList.add("open")};
+const cl=()=>M.classList.remove("open");$("#mx").onclick=cl;M.onclick=e=>{if(e.target==M)cl()};addEventListener("keydown",e=>e.key=="Escape"&&cl());
+const bg=$("#bg"),lk=$("#lk"),sc=$("#scrim");
+const tg=o=>{lk.classList.toggle("open",o);bg.classList.toggle("open",o);sc.classList.toggle("open",o);bg.setAttribute("aria-expanded",o);document.body.style.overflow=o?"hidden":""};
+bg.onclick=()=>tg(!lk.classList.contains("open"));sc.onclick=()=>tg(false);lk.onclick=e=>{if(e.target.closest("a"))tg(false)};
+addEventListener("keydown",e=>e.key=="Escape"&&tg(false));addEventListener("resize",()=>innerWidth>1000&&tg(false));
+const ind=$("#ind"),pb=$("#pb");
+function mv(a){if(!a||innerWidth<=1000)return;ind.style.opacity=1;ind.style.width=a.offsetWidth+"px";ind.style.transform=`translateX(${a.offsetLeft}px)`}
+const PDF="JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA3IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgNyAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0F1dGhvciAoS3Jpc2huYSBQYXJla2gpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMTkxOTE5MjkrMDAnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMTkxOTE5MjkrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKEtyaXNobmEgUGFyZWtoIC0gUmVzdW1lKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA0IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAyNjQ0Cj4+CnN0cmVhbQpHYiEjXT5CQWY2JnE4MDFrYmciRSRUdS9YU0ZhJT5POjdVNGFUQUclPkVwIjUkVyxqO2FzSiI3cDtgZWtJIk47KF1UXS08OFZKQFNEMDw8T0lKbjpdIXU2O0NxPDxTNVZmVldYWSg8SWZIalE3QFFuWjosZEpXKC8nMUZiZmMjPnBGKlMjMTk6Yy1lUyUxRHNyLGY1PFdfYy9KNWQpIyFPTVhGUylCV0BnZVJaMk1mPVQzVnUwPyU7Mj4+Q2xFRE1vcVA6IW5rSm5ARFkmQHFnaCMpbiQ1T2hiWTptRl5aPVhrQWlWVElKUSdWUyYnMmdxPDgiKm1wWjNyR1omTyU7XFc7OEJeQUVGO2xZXiRJRi9mLGZMMWFuXDxecE9NMiQjO0Niai5BTzxha3U4QjBYO0tuJiNBVHRMNGxOX3BsJml1TGRNOGMqTnQ8SDQpRUJcPkE/QzxARGlmQW5ZMS8mSm87WisyNUE5LEdVMWNOcT1XREVAaC8rYzRqO0UqXyJxaGM6bi9KYD1YVzM/Iy1jSmJnbzFmMDZNKGlyYHJZM1syN2pFO0hnLD1nbV1LcU0pVzdaMUpRM2RgTm83WnExdVwmPCFbUk9dMmI0RzNxPmI9cDVeSktKZXVFV0crZVctITMyZWUqSFZRQ2M5JCw0TGchcm06N3U+cmphdC1qNCY4MDdeMiE8Z1tLa1RyNF1NPz4yTWRcLi88JjotOzYnPGpBWkUkRjpnYyFZKyNiIWJSVkFCMTVdLktMQTQoKGsnZUlPLSgpST1ZK0llMjkuQDwiS1RCQl5jPUFuYidkcyE4QS8oVjtbS19tPzRUPEppXUZcbSZWMm1IYi9MPE41R1I2QDpVaFBeUitUXXJuI1R1U11Ocms1SWFsPWY4cSkhTU1cLTxfKkksJEQpNTQ+VnNXLSpLTiZZTiJAW2dGNjsoRyk7KlZycXAsWV8jZSxqdXNuU2FHUF5zPjhPcFA/Tj5uOkUiYHJkUT5jSitdVFllWyJfaUQlTTNtMFEhR2tZaygwPlFQUillNUQ/PW4vaT5WXC09ND9qWk0oPDhedVQ+RUk4S0BhVkk2PlpXcXJAVW9kLVRbV0djVzJVN1FUaUNkQDJbIVpXUjpoTExBI1pbTlcrLFhSWjluMUxTR1V1bEhcXipZMiVwQ2crUWc5Yi0+NUlhcnNjKUNbRzY3cnNrN1tfKVJaSUI/MycmJFpzNFE1aEQ1SSFgO2dMYlBrJENMO2dyIVxzYGkqLkRSQDBtYXBtWnBeVHM7MWs3NFRkLnIpJzsqYEZUT2Y0QjJjX3NATyJWTj1sRV9BY0dxcC81YnJHY04oWEZAaiE3XjhTRkkkR0JaNUUxO21DOmc/ZEwxM1ldRE1nSHVmUDZ1PUFHU0coNTddJD9EcnFmbU8xS1hUbT5hYmFEOjEkVCVlQz9VbVBNdEhWTUwyX01UPClwPV9dITZDT0c0MEYuPVJcR10zPXJxbiwhJGNjRVBdYEJCaTBDT1NdQThpSzxTbzFdIWA6ZmZZRk9KcFdlK0AhPlMpU2B1J0FLPy9eJ1w7SXBXZTZSWWY4bVU+Ui5FU0RGWXVsZUhMSy51M0AxQGkvKDE5LXI5Q1c8QSNSUEUyWD4iY1xUPGJrRDxZKmNxVGc7UTFRaCxyLDJeOWhUY1BFWmlwcihjPkd0RXI0NiJoM2ldYTdKXiouME1pOjw+SHBSWihiZ21aVWpXNT4uXU4vRkFAMU9ERkNcREIiU0FGS3QjI2ZlNkhpTDVLZmFKPjNtRXJDWSgzbUNjXTtCRzZlX3FBUVsqVCk5aSFSIiwpSXUqNDJeMD4zR3BVIi9JPVMrUV5PO0V1XS5QNycwSyhwL0pNKCMscjQ2QT9URz1fRWZtczJIPi9BZG51azM4c0pgQFgzaSw0SFdMRzVZLiQ2NF9KQ0AlNUA1LCtsOjRjSVVpXmBnUjIiaUxgWT1IWWI7aVl0cW0lW1cnS3NFbj9hTSVBUyVDNz90akZtO09jIlpGNUhNSERRRiheVF1FPjApT2huVj9vZ19DQlNHLWp1MT5QLiQ8c15dUFkrKiRyJkdyYSFlNW5TWiklST1sbFJbXTpSPkU3X2A5PFFQOjR1TjJJTyUiNFdPXEEmW1pkcTRuNmJlVjtIYSRMJDlrS1lmMi5laGkyREsmUUBoXztPcypRIm9QPTgycHRnI2U3byMsVVFDciNgKUhxZlJLViEwSik4QSFeajtfTz41YyhBa3Ncamc1OyhHTShpYTM1WmAlXEpocDNyTHE1ajs5LDk0TFs6UU9SNkl0cWE0YjplaF5cPXI9I3U9XjJeMVhqSEpfTEkySShZdGRYJ1E7KGFpaS9mO1okQVJHWm1mQVhAQkhfMyY3TiI8UzFWQ11YLGZPZV5eYVRXRVQ+KClNa3VaLGp0MEooQENGbEMoRXBJanBDSFgicyoybE0sInEjXE00R3ArQ0hfKWlyPi0pbU5mbWFNSFowS2dzIUI+XE1jV1xVMkotYGorSVNVTCZzOG48cm4hX1BlUmdyX0kyMEIkWCJxZEgoak9abjJRW3BaN0FnaFFySWdvNl9iQjJCP0pDMUVBNFAiRzBgWmBHSEUqPCYpSE0wYjVFQ2pST2o+RkpPKEgtZFk7R2NfJjdbb0JbRyNTWF88RnJILXRIS3BTR0tPRDZVQ2lbWF5MJjRpZ2hlJ2wjM01adU5aYGAnVCg6RGxUTllqVk5aXTc+Kydxcyk8WE0tOyFwSyZTZ0NiVUxGITNGMiYpQW5JdCJDMGJeLDwsJmZKUms2TWZrJjc0OmxsbEdII1JFSTM5ZFNzNCtGRVc7bCwhYF9kNyhWV19oT3FyPjMnXmo3IVlLTz8+TVRpLS89JG5XKT1mLjtkMDNEcigmSzs4WllebyZZb2tMZWAiO185Jk1tZFdMTEojPVtudHIhQEhwb2k6ZGUlI18/QD1wOFdrUGNcMFg7LEExYiRcUSNgW0dlOU9KTC5SSmBXLDVJclYxZTgkK2AuXEcsLlUlRSowMFYuYGBcaENOQV4qcU1TOmhfUk1UJ2gvYEkoblhVOkxxckBJRS1tLjtscEMkJnRdIyVaRyw4LTxIZ1c7SzpLVCwmbGk9XlAyYVUyLHJvOEJtNz5YZiVvZidHKy90WzEub0VTUWltRm1gKz9sRDAxXDpPXEVyPkcqI3VBQlJBaDhPQ0pAbTJWWVVbQHAhciFsYFUyU21lMDgxNlJVKWVHZjIoJnQ7QDljbm4xdGRNZCMkWC49cDY9YEVwYExVNzZcbzAoNEBHJF1WZ2VdJEUnb1VlK3JoNGViQyZzPllkIl0yT045KVs+RDIhXVxUaW1XRTBKWzE8ZWkkQ2whLi48RS5fbT4lJT00KkhYPWdPdWVfIm4jO1kxO1BLaUZtcUcwMDhgamxQLF87K0hNSCUkTmAkSmFzYiI1RzwwL2JCJkVhYXIyLzhxXFVuUGw+IjtFXWlyK2VPS0s7M2wuLnMkQEVwVSdmc0FCNS01M2EuJSY9SiRAIURiUX4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUyNCAwMDAwMCBuIAowMDAwMDAwNTkyIDAwMDAwIG4gCjAwMDAwMDA4ODMgMDAwMDAgbiAKMDAwMDAwMDk0MiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzxiNGE4NzU1YzhkZjU4YTY2ZGE4ZWY5ZTk2ZDQwYWI3YT48YjRhODc1NWM4ZGY1OGE2NmRhOGVmOWU5NmQ0MGFiN2E+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjM2NzcKJSVFT0YK";
+document.addEventListener("click",async e=>{const a=e.target.closest("[data-dl]");if(!a)return;e.preventDefault();
+const m=$("#dm");const u=Uint8Array.from(atob(PDF),c=>c.charCodeAt(0));try{const d=typeof claude!="undefined"?await claude.use("downloads"):null;if(d){await d.save({filename:"Krishna_Parekh_Resume.pdf",data:u})}else{const l=document.createElement("a");l.href=URL.createObjectURL(new Blob([u],{type:"application/pdf"}));l.download="Krishna_Parekh_Resume.pdf";document.body.appendChild(l);l.click();l.remove()}}catch(x){if(x&&x.code=="declined")return;if(m)m.textContent="Download isn’t available in this view. Open the page in claude.ai to save the PDF."}});
+const secs=[...document.querySelectorAll("section[id]")],lks=[...document.querySelectorAll(".links a:not(.m)")];
+const tp=$("#top");
+addEventListener("scroll",()=>{let cur=secs[0].id;secs.forEach(s=>{if(s.getBoundingClientRect().top<200)cur=s.id});lks.forEach(a=>{const o=a.getAttribute("href")=="#"+cur;a.classList.toggle("on",o);if(o)mv(a)});pb.style.transform=`scaleX(${scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)})`;tp.classList.toggle("show",scrollY>600)},{passive:true});
+tp.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+$("#yr").textContent=new Date().getFullYear();dispatchEvent(new Event("scroll"));addEventListener("resize",()=>mv(document.querySelector(".links a.on")));
+addEventListener("load",()=>setTimeout(()=>{const l=$("#load");l.style.opacity=0;setTimeout(()=>l.remove(),600)},500));
+</script></body></html>
